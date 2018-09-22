@@ -1,6 +1,6 @@
 # OpenCI
 
-Our vision is to bring our diverse open source communities together by facilitating the communication between us and our integration, deployment, delivery, and automation. We strive to involve others who share similar concerns as us and want to solve the challenges we all face in a collaborative manner.
+Our vision is to bring our diverse open source communities together by facilitating the communication between us and our integration, deployment, delivery, and automation. We strive to involve others who share similar concerns as us and want to solve the challenges we all face in a collaborative manner. 
 
 If you are interested in participating in this effort, please use the collaboration tools/communication channels listed towards the end of the page to get in touch with all of the OpenCI contributors.
 
@@ -40,7 +40,7 @@ OpenCI is Cross {Community,Project,Foundation} CICD/Infra initiative.
 
 ### Cross-Community Themes
 
-During the inaugural Cross Community CI/CD and Infra Workshop, participants identified the themes below as the first items to start working on together in a collaborative manner.
+During the inaugural Cross Community CI/CD and Infra Workshop, participants identified the themes below as the first items to start working on together in a collaborative manner. 
 
 * Vocabulary, Use Cases, Considerations, Constraints
     * Wavell Watson/CNCF, Monty Taylor/OpenStack, Andrew Grimberg/LF
@@ -58,7 +58,7 @@ The drivers identified for each of the theme are from different communities in o
 ### Volunteer Community Contacts:
 * OpenStack: Mohammed Naser (mnaser)
 * CNCF: Lucina Stricko (lixuna)
-* OpenDaylight: Daniel Farrell (dfarrell07)
+* OpenDaylight: Daniel Farrell (dfarrell07)    
 * OPNFV: Fatih Degirmenci (fdegir)
 * LF: Thanh Ha (zxiiro)
 * ODL/LF: Anil Belur (abelur)
@@ -75,9 +75,9 @@ The drivers identified for each of the theme are from different communities in o
 * GitHub: [https://github.com/openci](https://github.com/openci)
 * Mattermost: [https://mattermost.openci.io](https://mattermost.openci.io)
 * Wiki: [https://gitlab.openci.io/openci/community/wikis/home](https://gitlab.openci.io/openci/community/wikis/home)
-* Etherpad:
-* Ethercalc:
-* Backlog:
+* Etherpad: 
+* Ethercalc: 
+* Backlog: 
 
 ## Events
 
